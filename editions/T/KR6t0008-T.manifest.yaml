@@ -1,0 +1,82 @@
+canonical_identifier: bkk:krp/KR6t0008/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0008/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0008_001-T.yaml, hash: 'sha256:f154280da242b8908bce38b59b4d6290457d2117918526ebbec0e0463c91e9bf'}
+  - {seq: 2, filename: KR6t0008_002-T.yaml, hash: 'sha256:feaa2bc70f06f7fb7cf170372dbab6349529df825fbcdec29914ae0e13950efe'}
+  - {seq: 3, filename: KR6t0008_003-T.yaml, hash: 'sha256:b7b62766ffc5958cc29894f44a194b2e743417b69bd283485a2cbd60545254f0'}
+  - {seq: 4, filename: KR6t0008_004-T.yaml, hash: 'sha256:64b3d5198aa7898e850903f46b4e8555d18ab5cad4ba0d46522036d35cbeda80'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0008_001-T.markers.yaml, hash: 'sha256:89d947bc4fd30776fe64dc3d9d2690b38e35bc4f928fb9047a81e0d4e76fafda'}
+  - {seq: 2, role: markers, filename: assets/KR6t0008_002-T.markers.yaml, hash: 'sha256:c0e4905ce4c937a2dae437353073078dc2dab93ba1c0e5587ef1afb04cccb1ef'}
+  - {seq: 3, role: markers, filename: assets/KR6t0008_003-T.markers.yaml, hash: 'sha256:9a4a5db3cee3d2aca11b566545aaec0a58bdf661e18752aeefda099a91886d0b'}
+  - {seq: 4, role: markers, filename: assets/KR6t0008_004-T.markers.yaml, hash: 'sha256:c34e0dcb78afd3d6ccbac7cc10bcc45ee8bb866be5de1631b1a410c78dcd81d0'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 160
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 11023
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 12615
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 9276
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6t0008_T_004-0082b06.h.4
+    span:
+    - body
+    - 0
+    - 9276
+  label: 觀心覺夢鈔下
+  type: section
+  level: 2
+metadata:
+  title: 觀心覺夢鈔
+  identifiers:
+    krp: KR6t0008
+    canon: T
+    vol: '71'
+    'no': '2312'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0008.xml
+  edition:
+    short: T
+hash: sha256:3cf8de31149a12b2bab89748a1e51813ded5a36dac5e0c8472b185dee6f1143b

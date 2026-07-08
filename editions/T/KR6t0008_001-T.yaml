@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR6t0008/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 刻觀心覺夢鈔引此書也不著撰者名相傳是良遍法師作或云中觀法師作要之非學識倶優者斷不能作也客歲餘校此書授之剞劂當時竊疑其有脱誤然諸本竝同不敢妄改之比迄刻成更得一本字句整足最爲善本乃就前刻誤者正之剩者削之其脱者細書補之加一小圈以別注文覽者幸勿咎校訂之疎焉若夫此書之有益於學敎修觀讀者自知故不復贅寛政五年癸丑季秋望江戶沙門典壽撰
+  hash: sha256:67190bca4aa98b0aa246c934d91579386aa00904e83cbb978ac2f5d4885f669e
+  markers:
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6t0008_T_001-0065a02.h.1, level: 2, head_text: 刻觀心覺夢鈔引}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6t0008_T_001-0065a02.h.1}
+metadata:
+  title: 觀心覺夢鈔
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0008.xml
+hash: sha256:f154280da242b8908bce38b59b4d6290457d2117918526ebbec0e0463c91e9bf

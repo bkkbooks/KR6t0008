@@ -1,0 +1,65 @@
+canonical_identifier: bkk:krp/KR6t0008/T/v1/markers/1
+seq: 1
+markers:
+  front: []
+  body:
+  - {type: line-break, offset: 0, content: '', id: T_0065a02}
+  - {type: paragraph-break, offset: 7, content: '', id: KR6t0008_T_001-0065a03.p.1, role: open}
+  - {type: 'tls:seg', offset: 7, content: '', id: KR6t0008_T_001-0065a03.s1}
+  - {type: line-break, offset: 7, content: '', id: T_0065a03}
+  - {type: line-break, offset: 7, content: '', id: T_0065a04}
+  - {type: punctuation, offset: 15, content: 。, id: ''}
+  - {type: 'tls:seg', offset: 15, content: '', id: KR6t0008_T_001-0065a03.s2}
+  - {type: punctuation, offset: 23, content: 。, id: ''}
+  - {type: 'tls:seg', offset: 23, content: '', id: KR6t0008_T_001-0065a03.s3}
+  - {type: line-break, offset: 24, content: '', id: T_0065a05}
+  - {type: punctuation, offset: 25, content: 。, id: ''}
+  - {type: 'tls:seg', offset: 25, content: '', id: KR6t0008_T_001-0065a03.s4}
+  - {type: punctuation, offset: 30, content: 。, id: ''}
+  - {type: 'tls:seg', offset: 30, content: '', id: KR6t0008_T_001-0065a03.s5}
+  - {type: punctuation, offset: 38, content: 。, id: ''}
+  - {type: 'tls:seg', offset: 38, content: '', id: KR6t0008_T_001-0065a03.s6}
+  - {type: line-break, offset: 40, content: '', id: T_0065a06}
+  - {type: punctuation, offset: 43, content: 。, id: ''}
+  - {type: 'tls:seg', offset: 43, content: '', id: KR6t0008_T_001-0065a03.s7}
+  - {type: punctuation, offset: 53, content: 。, id: ''}
+  - {type: 'tls:seg', offset: 53, content: '', id: KR6t0008_T_001-0065a03.s8}
+  - {type: line-break, offset: 56, content: '', id: T_0065a07}
+  - {type: punctuation, offset: 61, content: 。, id: ''}
+  - {type: 'tls:seg', offset: 61, content: '', id: KR6t0008_T_001-0065a03.s9}
+  - {type: punctuation, offset: 66, content: 。, id: ''}
+  - {type: 'tls:seg', offset: 66, content: '', id: KR6t0008_T_001-0065a03.s10}
+  - {type: punctuation, offset: 71, content: 。, id: ''}
+  - {type: 'tls:seg', offset: 71, content: '', id: KR6t0008_T_001-0065a03.s11}
+  - {type: line-break, offset: 72, content: '', id: T_0065a08}
+  - {type: punctuation, offset: 75, content: 。, id: ''}
+  - {type: 'tls:seg', offset: 75, content: '', id: KR6t0008_T_001-0065a03.s12}
+  - {type: punctuation, offset: 79, content: 。, id: ''}
+  - {type: 'tls:seg', offset: 79, content: '', id: KR6t0008_T_001-0065a03.s13}
+  - {type: punctuation, offset: 87, content: 。, id: ''}
+  - {type: 'tls:seg', offset: 87, content: '', id: KR6t0008_T_001-0065a03.s14}
+  - {type: line-break, offset: 88, content: '', id: T_0065a09}
+  - {type: punctuation, offset: 95, content: 。, id: ''}
+  - {type: 'tls:seg', offset: 95, content: '', id: KR6t0008_T_001-0065a03.s15}
+  - {type: punctuation, offset: 99, content: 。, id: ''}
+  - {type: 'tls:seg', offset: 99, content: '', id: KR6t0008_T_001-0065a03.s16}
+  - {type: line-break, offset: 104, content: '', id: T_0065a10}
+  - {type: punctuation, offset: 106, content: 。, id: ''}
+  - {type: 'tls:seg', offset: 106, content: '', id: KR6t0008_T_001-0065a03.s17}
+  - {type: punctuation, offset: 114, content: 。, id: ''}
+  - {type: 'tls:seg', offset: 114, content: '', id: KR6t0008_T_001-0065a03.s18}
+  - {type: line-break, offset: 120, content: '', id: T_0065a11}
+  - {type: punctuation, offset: 124, content: 。, id: ''}
+  - {type: 'tls:seg', offset: 124, content: '', id: KR6t0008_T_001-0065a03.s19}
+  - {type: punctuation, offset: 136, content: 。, id: ''}
+  - {type: 'tls:seg', offset: 136, content: '', id: KR6t0008_T_001-0065a03.s20}
+  - {type: line-break, offset: 136, content: '', id: T_0065a12}
+  - {type: punctuation, offset: 140, content: 。, id: ''}
+  - {type: 'tls:seg', offset: 140, content: '', id: KR6t0008_T_001-0065a03.s21}
+  - {type: line-break, offset: 144, content: '', id: T_0065a13}
+  - {type: indent, offset: 144, content: 　, id: ''}
+  - {type: indent, offset: 144, content: 　, id: ''}
+  - {type: line-break, offset: 153, content: '', id: T_0065a14}
+  - {type: indent, offset: 153, content: 　, id: ''}
+  back: []
+hash: sha256:89d947bc4fd30776fe64dc3d9d2690b38e35bc4f928fb9047a81e0d4e76fafda
